@@ -1,7 +1,7 @@
 {
   "schema": "deltax.credit.requirements/0.1",
   "checkedAt": "2026-12-06",
-  "scope": "El Salvador y Perú; inventario inicial no exhaustivo; versiones regulatorias y políticas internas por validar. No equivale a elegibilidad ni aprobación.",
+  "scope": "Países AFCIA: El Salvador, Perú y República Dominicana. Catálogo inicial no exhaustivo; validar versiones regulatorias, aplicabilidad por entidad y políticas internas. No equivale a elegibilidad ni aprobación.",
   "states": [
     "sin_dato",
     "pendiente_verificacion",
@@ -731,6 +731,569 @@
           "condition": "after_approval"
         }
       ]
+    },
+    {
+      "id": "DO-L18302",
+      "country": "DO",
+      "institution": "Junta Monetaria / SB",
+      "product": "Ley 183-02, art. 51 a–e",
+      "source": "https://www.sb.gob.do/regulacion/compendio-de-leyes-y-reglamentos/ley-no-183-02-monetaria-y-financiera/",
+      "coverage": "regulatory_reference_version_check",
+      "requirements": [
+        {
+          "id": "DO-L18302.cashflow",
+          "key": "cashflow",
+          "label": "Documentación de flujos suficientes en moneda y plazo pactados y cambios en capacidad de pago",
+          "actor": "producer_or_bank",
+          "condition": "applicable"
+        },
+        {
+          "id": "DO-L18302.guarantee",
+          "key": "guarantee",
+          "label": "Existencia, naturaleza jurídica, rango y cobertura de garantías",
+          "actor": "producer_or_bank",
+          "condition": "if_guarantee"
+        },
+        {
+          "id": "DO-L18302.risk_report",
+          "key": "risk_report",
+          "label": "Informe de riesgos y decisión conforme a política interna",
+          "actor": "bank",
+          "condition": "applicable"
+        },
+        {
+          "id": "DO-L18302.renegotiation",
+          "key": "renegotiation",
+          "label": "Prórrogas y refinanciaciones documentadas",
+          "actor": "bank",
+          "condition": "if_applicable"
+        },
+        {
+          "id": "DO-L18302.provisions",
+          "key": "provisions",
+          "label": "Provisiones y clasificación de riesgo",
+          "actor": "bank",
+          "condition": "applicable"
+        },
+        {
+          "id": "DO-L18302.additional",
+          "key": "additional",
+          "label": "Información adicional requerida por autoridad",
+          "actor": "bank",
+          "condition": "if_applicable"
+        },
+        {
+          "id": "DO-L18302.retention",
+          "key": "retention",
+          "label": "Custodia de documentación durante diez años después de cancelación",
+          "actor": "bank",
+          "condition": "after_cancellation"
+        }
+      ]
+    },
+    {
+      "id": "DO-MICRO2025",
+      "country": "DO",
+      "institution": "Superintendencia de Bancos",
+      "product": "Circular CSB-REG-202500001, anexo V–VI",
+      "source": "https://www.sb.gob.do/media/ltll2ltc/circular-sb-csb-reg-202500001-aplicacion-reglamento-de-microcredito-y-anexo-signed.pdf",
+      "coverage": "regulatory_reference_version_check",
+      "requirements": [
+        {
+          "id": "DO-MICRO2025.total_debt",
+          "key": "total_debt",
+          "label": "Obligaciones con acreedores formales e informales",
+          "actor": "producer_or_bank",
+          "condition": "microcredit"
+        },
+        {
+          "id": "DO-MICRO2025.family_debt",
+          "key": "family_debt",
+          "label": "Deudas de cónyuge si se incluyen sus ingresos y familiares activos en negocio",
+          "actor": "producer_or_bank",
+          "condition": "microcredit_if_applicable"
+        },
+        {
+          "id": "DO-MICRO2025.net_income",
+          "key": "net_income",
+          "label": "Ingreso neto mensual o anual",
+          "actor": "producer_or_bank",
+          "condition": "microcredit"
+        },
+        {
+          "id": "DO-MICRO2025.creditors",
+          "key": "creditors",
+          "label": "Número de entidades acreedoras y relación deuda total/ingreso neto",
+          "actor": "bank",
+          "condition": "microcredit"
+        },
+        {
+          "id": "DO-MICRO2025.monitoring",
+          "key": "monitoring",
+          "label": "Monitoreo mensual del sobreendeudamiento",
+          "actor": "bank",
+          "condition": "microcredit_after_approval"
+        },
+        {
+          "id": "DO-MICRO2025.security",
+          "key": "security",
+          "label": "Integridad, seguridad y recuperación de información crediticia",
+          "actor": "bank",
+          "condition": "microcredit"
+        },
+        {
+          "id": "DO-MICRO2025.restructured",
+          "key": "restructured",
+          "label": "Análisis y seguimiento de operaciones reestructuradas",
+          "actor": "bank",
+          "condition": "microcredit_if_applicable"
+        }
+      ]
+    },
+    {
+      "id": "DO-REA",
+      "country": "DO",
+      "institution": "Junta Monetaria / SB",
+      "product": "Reglamento de Evaluación de Activos 2017",
+      "source": "https://www.sb.gob.do/regulacion/reglamentos/?categoria=Financiero&estado=Vigente&page=1&size=24",
+      "coverage": "regulatory_reference_version_check",
+      "requirements": [
+        {
+          "id": "DO-REA.classification",
+          "key": "classification",
+          "label": "Clasificación de riesgo según reglamento y segmento del deudor",
+          "actor": "bank",
+          "condition": "verify_segment"
+        },
+        {
+          "id": "DO-REA.version",
+          "key": "version",
+          "label": "Validar modificaciones y criterios de evaluación por segmento",
+          "actor": "bank",
+          "condition": "confirm_current_version"
+        }
+      ]
+    },
+    {
+      "id": "DO-ADEMI-MICRO",
+      "country": "DO",
+      "institution": "Banco Ademi",
+      "product": "Crédito Agrícola Micro",
+      "source": "https://bancoademi.com.do/productos/prestamo-credito-agricola-micro/",
+      "coverage": "partial_public",
+      "requirements": [
+        {
+          "id": "DO-ADEMI-MICRO.application",
+          "key": "application",
+          "label": "Formulario de solicitud",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "DO-ADEMI-MICRO.identity",
+          "key": "identity",
+          "label": "Identidad de la persona natural o representante autorizado",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "DO-ADEMI-MICRO.income",
+          "key": "income",
+          "label": "Carta laboral o movimientos bancarios de tres meses",
+          "actor": "producer",
+          "condition": "natural_person"
+        },
+        {
+          "id": "DO-ADEMI-MICRO.employment",
+          "key": "employment",
+          "label": "Antigüedad laboral mínima de seis meses",
+          "actor": "producer",
+          "condition": "employee",
+          "operator": ">=",
+          "value": 6
+        },
+        {
+          "id": "DO-ADEMI-MICRO.independent",
+          "key": "independent",
+          "label": "Evidencia de actividad e ingresos independientes",
+          "actor": "producer",
+          "condition": "self_employed"
+        },
+        {
+          "id": "DO-ADEMI-MICRO.experience",
+          "key": "experience",
+          "label": "Experiencia productiva mínima de 18 meses",
+          "actor": "producer",
+          "condition": "applicable",
+          "operator": ">=",
+          "value": 18
+        },
+        {
+          "id": "DO-ADEMI-MICRO.budget",
+          "key": "budget",
+          "label": "Presupuesto",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "DO-ADEMI-MICRO.guarantee",
+          "key": "guarantee",
+          "label": "Garantía hipotecaria, prendaria o solidaria según caso",
+          "actor": "producer",
+          "condition": "natural_person"
+        },
+        {
+          "id": "DO-ADEMI-MICRO.constitution",
+          "key": "constitution",
+          "label": "Documentos constitutivos vigentes",
+          "actor": "producer",
+          "condition": "legal_entity"
+        },
+        {
+          "id": "DO-ADEMI-MICRO.statutes",
+          "key": "statutes",
+          "label": "Estatutos certificados vigentes",
+          "actor": "producer",
+          "condition": "legal_entity"
+        },
+        {
+          "id": "DO-ADEMI-MICRO.registry",
+          "key": "registry",
+          "label": "Registro Mercantil vigente",
+          "actor": "producer",
+          "condition": "legal_entity"
+        },
+        {
+          "id": "DO-ADEMI-MICRO.rnc",
+          "key": "rnc",
+          "label": "Certificación RNC de DGII",
+          "actor": "producer",
+          "condition": "legal_entity"
+        },
+        {
+          "id": "DO-ADEMI-MICRO.assembly",
+          "key": "assembly",
+          "label": "Acta de asamblea ordinaria anual certificada",
+          "actor": "producer",
+          "condition": "legal_entity"
+        },
+        {
+          "id": "DO-ADEMI-MICRO.shareholders",
+          "key": "shareholders",
+          "label": "Lista certificada de accionistas presentes",
+          "actor": "producer",
+          "condition": "legal_entity"
+        },
+        {
+          "id": "DO-ADEMI-MICRO.authority",
+          "key": "authority",
+          "label": "Acta de autorización de representantes",
+          "actor": "producer",
+          "condition": "legal_entity"
+        },
+        {
+          "id": "DO-ADEMI-MICRO.financials",
+          "key": "financials",
+          "label": "Información financiera de la empresa",
+          "actor": "producer",
+          "condition": "legal_entity"
+        }
+      ]
+    },
+    {
+      "id": "DO-ADEMI-EMP",
+      "country": "DO",
+      "institution": "Banco Ademi",
+      "product": "Crédito Agrícola Empresarial",
+      "source": "https://bancoademi.com.do/productos/prestamo-credito-agricola-empresa/",
+      "coverage": "partial_public",
+      "requirements": [
+        {
+          "id": "DO-ADEMI-EMP.application",
+          "key": "application",
+          "label": "Formulario de solicitud",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "DO-ADEMI-EMP.identity",
+          "key": "identity",
+          "label": "Identidad de la persona natural o representante autorizado",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "DO-ADEMI-EMP.income",
+          "key": "income",
+          "label": "Carta laboral o movimientos bancarios de tres meses",
+          "actor": "producer",
+          "condition": "natural_person"
+        },
+        {
+          "id": "DO-ADEMI-EMP.employment",
+          "key": "employment",
+          "label": "Antigüedad laboral mínima de seis meses",
+          "actor": "producer",
+          "condition": "employee",
+          "operator": ">=",
+          "value": 6
+        },
+        {
+          "id": "DO-ADEMI-EMP.independent",
+          "key": "independent",
+          "label": "Evidencia de actividad e ingresos independientes",
+          "actor": "producer",
+          "condition": "self_employed"
+        },
+        {
+          "id": "DO-ADEMI-EMP.experience",
+          "key": "experience",
+          "label": "Experiencia productiva mínima de 18 meses",
+          "actor": "producer",
+          "condition": "applicable",
+          "operator": ">=",
+          "value": 18
+        },
+        {
+          "id": "DO-ADEMI-EMP.budget",
+          "key": "budget",
+          "label": "Presupuesto",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "DO-ADEMI-EMP.guarantee",
+          "key": "guarantee",
+          "label": "Garantía hipotecaria, prendaria o solidaria según caso",
+          "actor": "producer",
+          "condition": "natural_person"
+        },
+        {
+          "id": "DO-ADEMI-EMP.constitution",
+          "key": "constitution",
+          "label": "Documentos constitutivos vigentes",
+          "actor": "producer",
+          "condition": "legal_entity"
+        },
+        {
+          "id": "DO-ADEMI-EMP.statutes",
+          "key": "statutes",
+          "label": "Estatutos certificados vigentes",
+          "actor": "producer",
+          "condition": "legal_entity"
+        },
+        {
+          "id": "DO-ADEMI-EMP.registry",
+          "key": "registry",
+          "label": "Registro Mercantil vigente",
+          "actor": "producer",
+          "condition": "legal_entity"
+        },
+        {
+          "id": "DO-ADEMI-EMP.rnc",
+          "key": "rnc",
+          "label": "Certificación RNC de DGII",
+          "actor": "producer",
+          "condition": "legal_entity"
+        },
+        {
+          "id": "DO-ADEMI-EMP.assembly",
+          "key": "assembly",
+          "label": "Acta de asamblea ordinaria anual certificada",
+          "actor": "producer",
+          "condition": "legal_entity"
+        },
+        {
+          "id": "DO-ADEMI-EMP.shareholders",
+          "key": "shareholders",
+          "label": "Lista certificada de accionistas presentes",
+          "actor": "producer",
+          "condition": "legal_entity"
+        },
+        {
+          "id": "DO-ADEMI-EMP.authority",
+          "key": "authority",
+          "label": "Acta de autorización de representantes",
+          "actor": "producer",
+          "condition": "legal_entity"
+        },
+        {
+          "id": "DO-ADEMI-EMP.financials",
+          "key": "financials",
+          "label": "Información financiera de la empresa",
+          "actor": "producer",
+          "condition": "legal_entity"
+        }
+      ]
+    },
+    {
+      "id": "DO-BANFONDESA",
+      "country": "DO",
+      "institution": "BANFONDESA",
+      "product": "Crédito agropecuario",
+      "source": "https://banfondesa.com.do/productos/creditos/credito-agropecuario/",
+      "coverage": "partial_public",
+      "requirements": [
+        {
+          "id": "DO-BANFONDESA.activity",
+          "key": "activity",
+          "label": "Productor pequeño o mediano con ingreso principalmente agropecuario o agroindustrial",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "DO-BANFONDESA.income",
+          "key": "income",
+          "label": "Comprobantes de ingresos del negocio; FAQ general",
+          "actor": "producer",
+          "condition": "self_employed"
+        },
+        {
+          "id": "DO-BANFONDESA.guarantee",
+          "key": "guarantee",
+          "label": "Garantía según monto, historial y solvencia; FAQ general",
+          "actor": "producer_or_bank",
+          "condition": "confirm_institution"
+        },
+        {
+          "id": "DO-BANFONDESA.assessment",
+          "key": "assessment",
+          "label": "Evaluación por oficial de negocios",
+          "actor": "bank",
+          "condition": "applicable"
+        }
+      ]
+    },
+    {
+      "id": "DO-FEDA",
+      "country": "DO",
+      "institution": "Banco Agrícola / FEDA",
+      "product": "Financiamiento a pequeños y medianos productores",
+      "source": "https://feda.panel-dev-pys.ogtic.gob.do/servicios/financiamiento-a-traves-del-banco-agricola-a-pequenos-y-medianos-productores-agropecuarios/",
+      "coverage": "partial_public",
+      "requirements": [
+        {
+          "id": "DO-FEDA.application",
+          "key": "application",
+          "label": "Solicitud de financiamiento dirigida al Director Ejecutivo",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "DO-FEDA.project",
+          "key": "project",
+          "label": "Proyecto o propuesta de financiamiento",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "DO-FEDA.legal",
+          "key": "legal",
+          "label": "Documentos legales de la organización y documentos personales",
+          "actor": "producer",
+          "condition": "verify_applicability"
+        },
+        {
+          "id": "DO-FEDA.socioeconomic",
+          "key": "socioeconomic",
+          "label": "Estudio socioeconómico elaborado por FEDA",
+          "actor": "bank",
+          "condition": "applicable"
+        },
+        {
+          "id": "DO-FEDA.technical",
+          "key": "technical",
+          "label": "Informe técnico de potencial productivo",
+          "actor": "bank",
+          "condition": "applicable"
+        },
+        {
+          "id": "DO-FEDA.viability",
+          "key": "viability",
+          "label": "Evaluación técnica y financiera",
+          "actor": "bank",
+          "condition": "applicable"
+        },
+        {
+          "id": "DO-FEDA.committee",
+          "key": "committee",
+          "label": "Revisión de expediente por comité y decisión",
+          "actor": "bank",
+          "condition": "applicable"
+        },
+        {
+          "id": "DO-FEDA.contract",
+          "key": "contract",
+          "label": "Contrato y certificación correspondiente",
+          "actor": "bank",
+          "condition": "after_approval"
+        },
+        {
+          "id": "DO-FEDA.schedule",
+          "key": "schedule",
+          "label": "Cronograma de desembolso y amortización",
+          "actor": "bank",
+          "condition": "after_approval"
+        }
+      ]
+    },
+    {
+      "id": "DO-BHD",
+      "country": "DO",
+      "institution": "Banco BHD",
+      "product": "Soluciones agropecuarias",
+      "source": "https://open.bhd.com.do/soluciones/agropecuario",
+      "coverage": "product_identified_not_full_checklist",
+      "requirements": [
+        {
+          "id": "DO-BHD.checklist",
+          "key": "checklist",
+          "label": "Requisitos documentales específicos del producto no confirmados",
+          "actor": "bank",
+          "condition": "confirm_institution"
+        }
+      ]
+    },
+    {
+      "id": "DO-BANRESERVAS",
+      "country": "DO",
+      "institution": "Banreservas",
+      "product": "Financiamiento sector productivo agropecuario",
+      "source": "https://www.banreservas.com/personal/prestamos/",
+      "coverage": "product_identified_not_full_checklist",
+      "requirements": [
+        {
+          "id": "DO-BANRESERVAS.checklist",
+          "key": "checklist",
+          "label": "Identificar línea vigente y requisitos específicos",
+          "actor": "bank",
+          "condition": "confirm_institution"
+        }
+      ]
     }
-  ]
+  ],
+  "program": {
+    "name": "WFP–AFCIA",
+    "countries": [
+      "SV",
+      "PE",
+      "DO"
+    ],
+    "source": "https://es.wfp.org/noticias/wfp-expande-el-acelerador-de-innovacion-climatica-del-fondo-de-adaptacion-america-latina-y"
+  },
+  "institutionUniverse": {
+    "DO": {
+      "source": "https://www.sb.gob.do/supervisados/entidades-de-intermediacion-financiera/",
+      "asOf": "2026-12-06",
+      "total": 46,
+      "breakdown": {
+        "multipleBanks": 17,
+        "savingsCreditBanks": 14,
+        "creditCorporations": 3,
+        "savingsLoanAssociations": 10,
+        "publicEntities": 2
+      },
+      "coverage": "official_directory_counts_only; cooperative universe separate; institution-by-institution review pending"
+    }
+  }
 }
