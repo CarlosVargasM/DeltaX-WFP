@@ -248,8 +248,17 @@
           "label": "Garantía según modalidad",
           "actor": "producer_or_bank",
           "condition": "verify_product"
+        },
+        {
+          "id": "SV-BFA.utility",
+          "key": "utility",
+          "label": "Recibo de agua o electricidad",
+          "actor": "producer",
+          "condition": "applicable",
+          "source": "https://www.bfa.gob.sv/preguntas-frecuentes-2/"
         }
-      ]
+      ],
+      "secondarySource": "https://www.bfa.gob.sv/preguntas-frecuentes-2/"
     },
     {
       "id": "SV-AGRICOLA",
@@ -1270,6 +1279,624 @@
           "condition": "confirm_institution"
         }
       ]
+    },
+    {
+      "id": "SV-BFA-MICRO",
+      "country": "SV",
+      "institution": "BFA",
+      "product": "Microcrédito",
+      "source": "https://www.bfa.gob.sv/preguntas-frecuentes-2/",
+      "coverage": "partial_public",
+      "checkedAt": "2026-12-06",
+      "requirements": [
+        {
+          "id": "SV-BFA-MICRO.identity",
+          "key": "identity",
+          "label": "DUI original del solicitante",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "SV-BFA-MICRO.cosigner",
+          "key": "cosigner",
+          "label": "DUI original del codeudor",
+          "actor": "producer",
+          "condition": "verify_product"
+        },
+        {
+          "id": "SV-BFA-MICRO.utility",
+          "key": "utility",
+          "label": "Recibo de agua o electricidad",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "SV-BFA-MICRO.experience",
+          "key": "experience",
+          "label": "Experiencia mínima de un año en actividad económica",
+          "actor": "producer",
+          "condition": "applicable",
+          "operator": ">=",
+          "value": 12
+        }
+      ]
+    },
+    {
+      "id": "SV-BFA-PYME",
+      "country": "SV",
+      "institution": "BFA",
+      "product": "Crédito PYME",
+      "source": "https://www.bfa.gob.sv/preguntas-frecuentes-2/",
+      "coverage": "partial_public",
+      "checkedAt": "2026-12-06",
+      "requirements": [
+        {
+          "id": "SV-BFA-PYME.identity",
+          "key": "identity",
+          "label": "DUI original del solicitante",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "SV-BFA-PYME.cosigner",
+          "key": "cosigner",
+          "label": "DUI original del codeudor",
+          "actor": "producer",
+          "condition": "verify_product"
+        },
+        {
+          "id": "SV-BFA-PYME.utility",
+          "key": "utility",
+          "label": "Recibo de agua o electricidad",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "SV-BFA-PYME.experience",
+          "key": "experience",
+          "label": "Experiencia mínima de un año en actividad económica",
+          "actor": "producer",
+          "condition": "applicable",
+          "operator": ">=",
+          "value": 12
+        },
+        {
+          "id": "SV-BFA-PYME.vat",
+          "key": "vat",
+          "label": "Seis últimas declaraciones IVA",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "SV-BFA-PYME.tax",
+          "key": "tax",
+          "label": "Dos declaraciones de renta",
+          "actor": "producer",
+          "condition": "applicable"
+        }
+      ]
+    },
+    {
+      "id": "SV-BFA-RURAL",
+      "country": "SV",
+      "institution": "BFA",
+      "product": "Crédito sostenible para desarrollo rural",
+      "source": "https://www.bfa.gob.sv/preguntas-frecuentes-2/",
+      "coverage": "partial_public",
+      "checkedAt": "2026-12-06",
+      "requirements": [
+        {
+          "id": "SV-BFA-RURAL.identity",
+          "key": "identity",
+          "label": "DUI original del solicitante",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "SV-BFA-RURAL.cosigner",
+          "key": "cosigner",
+          "label": "DUI original del codeudor",
+          "actor": "producer",
+          "condition": "verify_product"
+        },
+        {
+          "id": "SV-BFA-RURAL.utility",
+          "key": "utility",
+          "label": "Recibo de agua o electricidad",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "SV-BFA-RURAL.experience",
+          "key": "experience",
+          "label": "Experiencia mínima de un año en actividad económica",
+          "actor": "producer",
+          "condition": "applicable",
+          "operator": ">=",
+          "value": 12
+        },
+        {
+          "id": "SV-BFA-RURAL.induction",
+          "key": "induction",
+          "label": "Inducción con CONAMYPE",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "SV-BFA-RURAL.other",
+          "key": "other",
+          "label": "Requisitos adicionales según destino",
+          "actor": "bank",
+          "condition": "confirm_institution"
+        }
+      ]
+    },
+    {
+      "id": "PE-CRAC-ANDES",
+      "country": "PE",
+      "institution": "Caja Rural Los Andes",
+      "product": "Crédito agropecuario",
+      "source": "https://losandes.pe/creditos/credito-agropecuario/",
+      "coverage": "partial_public",
+      "checkedAt": "2026-12-06",
+      "requirements": [
+        {
+          "id": "PE-CRAC-ANDES.type",
+          "key": "type",
+          "label": "Persona natural o jurídica",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "PE-CRAC-ANDES.territory",
+          "key": "territory",
+          "label": "Actividad dentro de cobertura de atención",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "PE-CRAC-ANDES.arrears",
+          "key": "arrears",
+          "label": "Sin obligaciones vencidas pendientes en sistema financiero y comercial",
+          "actor": "producer_or_bank",
+          "condition": "applicable"
+        },
+        {
+          "id": "PE-CRAC-ANDES.identity",
+          "key": "identity",
+          "label": "DNI titular y/o pareja",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "PE-CRAC-ANDES.address",
+          "key": "address",
+          "label": "Documento de domicilio o negocio",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "PE-CRAC-ANDES.utility",
+          "key": "utility",
+          "label": "Recibo servicios de hasta dos meses o declaración equivalente",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "PE-CRAC-ANDES.experience",
+          "key": "experience",
+          "label": "Documentación de antigüedad de actividad",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "PE-CRAC-ANDES.tenure",
+          "key": "tenure",
+          "label": "Terreno propio o alquilado",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "PE-CRAC-ANDES.field_visit",
+          "key": "field_visit",
+          "label": "Validación del predio por asesor",
+          "actor": "bank",
+          "condition": "applicable"
+        },
+        {
+          "id": "PE-CRAC-ANDES.amount_min",
+          "key": "amount_min",
+          "label": "Monto mínimo PEN",
+          "actor": "producer",
+          "condition": "applicable",
+          "operator": ">=",
+          "value": 300
+        },
+        {
+          "id": "PE-CRAC-ANDES.amount_max",
+          "key": "amount_max",
+          "label": "Máximo PEN sujeto a evaluación y garantía",
+          "actor": "producer",
+          "condition": "applicable",
+          "operator": "<=",
+          "value": 300000
+        },
+        {
+          "id": "PE-CRAC-ANDES.term_monthly",
+          "key": "term_monthly",
+          "label": "Capital de trabajo mensual máximo 18 meses",
+          "actor": "producer",
+          "condition": "monthly_working_capital",
+          "operator": "<=",
+          "value": 18
+        },
+        {
+          "id": "PE-CRAC-ANDES.term_harvest",
+          "key": "term_harvest",
+          "label": "Capital de trabajo pago libre/unicuota máximo 12 meses",
+          "actor": "producer",
+          "condition": "harvest_working_capital",
+          "operator": "<=",
+          "value": 12
+        },
+        {
+          "id": "PE-CRAC-ANDES.term_assets_no_security",
+          "key": "term_assets_no_security",
+          "label": "Activos, agua y saneamiento sin garantía real máximo 36 meses",
+          "actor": "producer",
+          "condition": "fixed_assets_no_real_security",
+          "operator": "<=",
+          "value": 36
+        },
+        {
+          "id": "PE-CRAC-ANDES.term_assets_security",
+          "key": "term_assets_security",
+          "label": "Activos, agua y saneamiento con garantía real máximo 60 meses",
+          "actor": "producer",
+          "condition": "fixed_assets_real_security",
+          "operator": "<=",
+          "value": 60
+        },
+        {
+          "id": "PE-CRAC-ANDES.rep_id",
+          "key": "rep_id",
+          "label": "DNI representantes",
+          "actor": "producer",
+          "condition": "legal_entity"
+        },
+        {
+          "id": "PE-CRAC-ANDES.constitution",
+          "key": "constitution",
+          "label": "Escritura y modificaciones",
+          "actor": "producer",
+          "condition": "legal_entity"
+        },
+        {
+          "id": "PE-CRAC-ANDES.power",
+          "key": "power",
+          "label": "Vigencia de poderes de hasta 15 días",
+          "actor": "producer",
+          "condition": "legal_entity"
+        },
+        {
+          "id": "PE-CRAC-ANDES.tax_id",
+          "key": "tax_id",
+          "label": "Ficha RUC o CIR",
+          "actor": "producer",
+          "condition": "legal_entity"
+        },
+        {
+          "id": "PE-CRAC-ANDES.tax_returns",
+          "key": "tax_returns",
+          "label": "Renta anual y tres últimos PDT",
+          "actor": "producer",
+          "condition": "legal_entity"
+        }
+      ]
+    },
+    {
+      "id": "PE-COOPAC-ANDES",
+      "country": "PE",
+      "institution": "COOPAC Los Andes",
+      "product": "Préstamo agrícola",
+      "source": "https://coopaclosandes.puyu.pe/productos/prestamo-agricola",
+      "coverage": "partial_public",
+      "checkedAt": "2026-12-06",
+      "requirements": [
+        {
+          "id": "PE-COOPAC-ANDES.membership",
+          "key": "membership",
+          "label": "Socio hábil",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "PE-COOPAC-ANDES.segment",
+          "key": "segment",
+          "label": "Micro o pequeña empresa",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "PE-COOPAC-ANDES.purpose",
+          "key": "purpose",
+          "label": "Actividad agrícola o inversión productiva",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "PE-COOPAC-ANDES.tenure",
+          "key": "tenure",
+          "label": "Propiedad o posesión acreditada; incluye modalidades comunales y anticresis",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "PE-COOPAC-ANDES.experience",
+          "key": "experience",
+          "label": "Experiencia agrícola mínima 12 meses",
+          "actor": "producer",
+          "condition": "applicable",
+          "operator": ">=",
+          "value": 12
+        },
+        {
+          "id": "PE-COOPAC-ANDES.financing_share",
+          "key": "financing_share",
+          "label": "Hasta 60% de costo de producción o inversión",
+          "actor": "producer",
+          "condition": "applicable",
+          "operator": "<=",
+          "value": 60
+        },
+        {
+          "id": "PE-COOPAC-ANDES.crop_amount",
+          "key": "crop_amount",
+          "label": "Cultivos hasta PEN 10000",
+          "actor": "producer",
+          "condition": "crop",
+          "operator": "<=",
+          "value": 10000
+        },
+        {
+          "id": "PE-COOPAC-ANDES.investment_amount",
+          "key": "investment_amount",
+          "label": "Inversión hasta PEN 90000",
+          "actor": "producer",
+          "condition": "investment",
+          "operator": "<=",
+          "value": 90000
+        },
+        {
+          "id": "PE-COOPAC-ANDES.crop_term",
+          "key": "crop_term",
+          "label": "Cultivos hasta 12 meses",
+          "actor": "producer",
+          "condition": "crop",
+          "operator": "<=",
+          "value": 12
+        },
+        {
+          "id": "PE-COOPAC-ANDES.investment_term",
+          "key": "investment_term",
+          "label": "Inversión hasta 60 meses",
+          "actor": "producer",
+          "condition": "investment",
+          "operator": "<=",
+          "value": 60
+        },
+        {
+          "id": "PE-COOPAC-ANDES.assessment",
+          "key": "assessment",
+          "label": "Evaluación según política cooperativa",
+          "actor": "bank",
+          "condition": "applicable"
+        }
+      ]
+    },
+    {
+      "id": "PE-BCP-AGRO",
+      "country": "PE",
+      "institution": "Banco de Crédito del Perú",
+      "product": "Capital de trabajo para agricultores",
+      "source": "https://www.viabcp.com/pymes/financiamiento/liquidez-para-negocio/capital-de-trabajo-agricultores",
+      "coverage": "product_identified_not_full_checklist",
+      "checkedAt": "2026-12-06",
+      "requirements": [
+        {
+          "id": "PE-BCP-AGRO.purpose",
+          "key": "purpose",
+          "label": "Financiamiento de campaña agrícola",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "PE-BCP-AGRO.checklist",
+          "key": "checklist",
+          "label": "Requisitos documentales completos no verificados; página no accesible en consulta",
+          "actor": "bank",
+          "condition": "confirm_institution"
+        }
+      ]
+    },
+    {
+      "id": "SV-NRP36",
+      "country": "SV",
+      "institution": "BCR / UIF",
+      "product": "NRP-36 art. 4; modificación CN-05/2026 vigente 15 julio 2026",
+      "source": "https://www.bcr.gob.sv/regulaciones/upload/NRP-36.pdf",
+      "coverage": "regulatory_reference_version_check",
+      "checkedAt": "2026-12-06",
+      "article": "4",
+      "versionEffective": "2026-07-15",
+      "note": "Art. 4 remite al instructivo UIF; requisitos documentales literales pendientes de desagregar.",
+      "requirements": [
+        {
+          "id": "SV-NRP36.kyc",
+          "key": "kyc",
+          "label": "Identificación y conocimiento de clientes conforme a instructivo UIF",
+          "actor": "producer_or_bank",
+          "condition": "verify_uif_instructive"
+        },
+        {
+          "id": "SV-NRP36.beneficial_owner",
+          "key": "beneficial_owner",
+          "label": "Beneficiario final conforme a instructivo UIF",
+          "actor": "producer_or_bank",
+          "condition": "verify_uif_instructive"
+        },
+        {
+          "id": "SV-NRP36.due_diligence",
+          "key": "due_diligence",
+          "label": "Diligencia proporcional al riesgo conforme a instructivo UIF",
+          "actor": "bank",
+          "condition": "applicable"
+        },
+        {
+          "id": "SV-NRP36.pep",
+          "key": "pep",
+          "label": "Verificación PEP según instructivo UIF",
+          "actor": "bank",
+          "condition": "applicable"
+        },
+        {
+          "id": "SV-NRP36.monitoring",
+          "key": "monitoring",
+          "label": "Monitoreo y señales de alerta según instructivo UIF",
+          "actor": "bank",
+          "condition": "applicable"
+        }
+      ]
+    },
+    {
+      "id": "PE-SBS2660",
+      "country": "PE",
+      "institution": "SBS",
+      "product": "Resolución SBS 2660-2015 y modificatorias",
+      "source": "https://www.sbs.gob.pe/app/pp/INT_CN/Paginas/Busqueda/BusquedaPortalUIF.aspx?normaId=1540",
+      "coverage": "regulatory_reference_version_check",
+      "checkedAt": "2026-12-06",
+      "note": "Registro SBS indica vigente; etapas según glosario SBS. Desagregación literal y regímenes COOPAC pendientes.",
+      "secondarySource": "https://www.sbs.gob.pe/prevencion-de-lavado-activos/glosario",
+      "requirements": [
+        {
+          "id": "PE-SBS2660.identification",
+          "key": "identification",
+          "label": "Identificación del cliente",
+          "actor": "producer_or_bank",
+          "condition": "verify_entity_scope"
+        },
+        {
+          "id": "PE-SBS2660.verification",
+          "key": "verification",
+          "label": "Verificación de identidad",
+          "actor": "bank",
+          "condition": "verify_entity_scope"
+        },
+        {
+          "id": "PE-SBS2660.monitoring",
+          "key": "monitoring",
+          "label": "Monitoreo durante relación comercial",
+          "actor": "bank",
+          "condition": "verify_entity_scope"
+        }
+      ]
+    },
+    {
+      "id": "DO-L15517",
+      "country": "DO",
+      "institution": "SB",
+      "product": "Ley 155-17 arts. 36, 38–43",
+      "source": "https://sb.gob.do/media/oepagpnr/ley-no-155-17-contra-el-lavado-de-activos-y-el-financiamiento-del-terrorismo.pdf",
+      "coverage": "regulatory_reference_version_check",
+      "checkedAt": "2026-12-06",
+      "article": "36, 38–43",
+      "requirements": [
+        {
+          "id": "DO-L15517.identity",
+          "key": "identity",
+          "label": "Identificación y verificación mediante fuentes fiables independientes",
+          "actor": "producer_or_bank",
+          "condition": "applicable"
+        },
+        {
+          "id": "DO-L15517.representative",
+          "key": "representative",
+          "label": "Identidad y facultades del representante",
+          "actor": "producer_or_bank",
+          "condition": "if_representative"
+        },
+        {
+          "id": "DO-L15517.beneficial_owner",
+          "key": "beneficial_owner",
+          "label": "Identificación y verificación del beneficiario final",
+          "actor": "producer_or_bank",
+          "condition": "verify_applicability"
+        },
+        {
+          "id": "DO-L15517.purpose",
+          "key": "purpose",
+          "label": "Propósito y naturaleza de relación comercial",
+          "actor": "producer_or_bank",
+          "condition": "applicable"
+        },
+        {
+          "id": "DO-L15517.risk",
+          "key": "risk",
+          "label": "Verificación conforme al nivel de riesgo",
+          "actor": "bank",
+          "condition": "applicable"
+        },
+        {
+          "id": "DO-L15517.funds",
+          "key": "funds",
+          "label": "Origen y destino de fondos cuando sea necesario",
+          "actor": "producer_or_bank",
+          "condition": "risk_based"
+        },
+        {
+          "id": "DO-L15517.company",
+          "key": "company",
+          "label": "Razón social, identificador fiscal, forma jurídica y existencia",
+          "actor": "producer",
+          "condition": "legal_entity"
+        },
+        {
+          "id": "DO-L15517.ownership",
+          "key": "ownership",
+          "label": "Estructura de propiedad, control y alta gerencia",
+          "actor": "producer_or_bank",
+          "condition": "legal_entity"
+        },
+        {
+          "id": "DO-L15517.address",
+          "key": "address",
+          "label": "Dirección establecimiento principal",
+          "actor": "producer",
+          "condition": "legal_entity"
+        },
+        {
+          "id": "DO-L15517.monitoring",
+          "key": "monitoring",
+          "label": "Monitoreo continuo y actualización de antecedentes",
+          "actor": "bank",
+          "condition": "applicable"
+        },
+        {
+          "id": "DO-L15517.enhanced",
+          "key": "enhanced",
+          "label": "Diligencia ampliada cuando corresponda",
+          "actor": "bank",
+          "condition": "risk_based"
+        },
+        {
+          "id": "DO-L15517.retention",
+          "key": "retention",
+          "label": "Conservación de registros al menos 10 años tras relación o transacción ocasional",
+          "actor": "bank",
+          "condition": "applicable"
+        }
+      ]
     }
   ],
   "program": {
@@ -1294,6 +1921,23 @@
         "publicEntities": 2
       },
       "coverage": "official_directory_counts_only; cooperative universe separate; institution-by-institution review pending"
+    },
+    "SV": {
+      "source": "https://ssf.gob.sv/supervisadas/",
+      "additionalSources": [
+        "https://ssf.gob.sv/bancos-estatales/",
+        "https://ssf.gob.sv/bancos/",
+        "https://ssf.gob.sv/bancos-cooperativos-agencias/",
+        "https://igd.gob.sv/entidades-miembros/"
+      ],
+      "coverage": "directories_identified; enumeration_pending"
+    },
+    "PE": {
+      "source": "https://www.sbs.gob.pe/app/stats_net/stats/EstadisticaSistemaFinanciero.aspx",
+      "additionalSources": [
+        "https://www.sbs.gob.pe/app/pp/empresasweb/Paginas/EmpCaptarDep.aspx"
+      ],
+      "coverage": "directories_identified; enumeration_pending; deposit registry not exhaustive for lenders"
     }
   }
 }
