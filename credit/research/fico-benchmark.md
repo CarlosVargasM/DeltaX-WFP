@@ -1,0 +1,19 @@
+# FICO como referencia metodológica de riesgo crediticio agrícola
+Fecha: 2026-12-06. Alcance: todos los cultivos de El Salvador, Perú y República Dominicana (WFP–AFCIA).
+## Referencias públicas
+- FICO Score: https://www.myfico.com/credit-education/whats-in-your-credit-score — categorías generales de importancia 35% historial de pago, 30% deuda, 15% antigüedad, 10% crédito nuevo y 10% mezcla. No son coeficientes del algoritmo ni pesos transferibles a DeltaX.
+- FICO 10T: https://www.myfico.com/credit-education/credit-scores/fico-score-versions — tendencias históricas de información crediticia.
+- UltraFICO de nueva generación (20/05/2026): https://investors.fico.com/news-releases/news-release-details/next-generation-ultraficor-score-now-available — datos autorizados de flujo de caja junto con datos crediticios.
+- FICO XD / inclusión financiera: https://investors.fico.com/news-releases/news-release-details/fico-launches-digital-tool-hub-help-lenders-accelerate-credit — alternativas para expedientes crediticios limitados.
+- FICO SBSS: https://investors.fico.com/news-releases/news-release-details/fico-introduces-expanded-analytic-service-speed-small-business/ — modelos de riesgo de pequeñas empresas y múltiples fuentes; antecedente histórico, verificar versiones actuales.
+- FICO Resilience Index: referencia conceptual de sensibilidad económica adversa; investigación técnica adicional pendiente.
+- Aplicación regional en Brasil: https://investors.fico.com/news-releases/news-release-details/fico-launches-small-business-credit-score-quod-brazil/ — modelo adaptado a datos de pequeñas empresas locales.
+## Arquitectura propuesta
+1. Checklist documental/regulatorio por país, entidad y producto: separado de cualquier score.
+2. Evidencia financiera autorizada: pagos, atrasos, saldos, obligaciones formales/informales, ingresos observados, gastos y estacionalidad. AgroWeb3 y billeteras Perú: adaptadores pendientes de credenciales, no duplicar identidad.
+3. Evidencia agrícola: área neta, inventario, cosechas reales, min/media/max históricos, frontera alcanzable, P10/P50/P90 calibrados, precio, costos, pérdidas, cobertura de seguros y riesgos. Referencia: production-frontier.md. No tratar estimaciones como ventas ni carbono no vendido como efectivo.
+4. Análisis de estrés de caja por campaña y calendario de deuda; identificar brechas de liquidez y escenarios de pérdida. Probabilidad de insuficiencia de caja no equivale a probabilidad de incumplimiento.
+5. Modelo estadístico independiente de PD: solo tras acceso autorizado a cohortes históricas de créditos y resultados. Definir evento de incumplimiento y horizonte (p. ej. 12 meses, sujeto a norma y producto), observación y ventana de desempeño. Baseline interpretable (regresión logística), comparar alternativas; calibrar por país, segmento y producto con datos suficientes; evaluar Brier, AUC, calibración, estabilidad y sesgo, validación temporal y externa. Datos faltantes no equivalen a incumplimiento. No usar atributos sensibles ni proxies injustificados; revisión de equidad, privacidad, explicabilidad y consentimiento. No emitir PD ni score cuando falten datos o validación. No reutilizar pesos 35/30/15/10/10. No presentar resultados como FICO oficial ni utilizar su marca como nombre de producto; código y algoritmo propietarios no reproducidos.
+6. Salidas separadas: completitud documental, calidad de evidencia, bandas productivas, cobertura de deuda bajo escenarios, riesgo estimado cuando esté validado; revisión humana y decisión exclusiva de entidad financiera. Sin aprobación/rechazo automático.
+## Estado
+Investigación y especificación inicial, no modelo entrenado, licenciado ni validado. Sin datos personales, muestras reales de crédito ni credenciales en repositorio público. Integraciones externas permanecen pendientes.
