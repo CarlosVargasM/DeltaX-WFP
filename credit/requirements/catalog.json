@@ -1,0 +1,736 @@
+{
+  "schema": "deltax.credit.requirements/0.1",
+  "checkedAt": "2026-12-06",
+  "scope": "El Salvador y Perú; inventario inicial no exhaustivo; versiones regulatorias y políticas internas por validar. No equivale a elegibilidad ni aprobación.",
+  "states": [
+    "sin_dato",
+    "pendiente_verificacion",
+    "evidencia_presentada",
+    "verificado",
+    "no_cumple",
+    "no_aplica",
+    "responsabilidad_entidad",
+    "no_publicado"
+  ],
+  "rules": [
+    {
+      "id": "SV-NCB022",
+      "country": "SV",
+      "institution": "BCR / SSF",
+      "product": "Expediente empresarial: anexo 2",
+      "source": "https://ssf.gob.sv/descargas/upload/NCB-022.pdf?v=1691269922",
+      "coverage": "regulatory_reference_version_check",
+      "requirements": [
+        {
+          "id": "SV-NCB022.application",
+          "key": "application",
+          "label": "Solicitud de crédito",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "SV-NCB022.contract",
+          "key": "contract",
+          "label": "Instrumento contractual",
+          "actor": "bank",
+          "condition": "after_approval"
+        },
+        {
+          "id": "SV-NCB022.viability",
+          "key": "viability",
+          "label": "Evaluación de solvencia, destino, fuentes de repago y comportamiento",
+          "actor": "bank",
+          "condition": "applicable"
+        },
+        {
+          "id": "SV-NCB022.financials",
+          "key": "financials",
+          "label": "Estados financieros de dos ejercicios; ponderación no aplicada a micro y pequeñas empresas",
+          "actor": "producer",
+          "condition": "verify_segment"
+        },
+        {
+          "id": "SV-NCB022.cashflow",
+          "key": "cashflow",
+          "label": "Flujo mensual proyectado a un año",
+          "actor": "producer_or_bank",
+          "condition": "declining_loan_over_12_months"
+        },
+        {
+          "id": "SV-NCB022.approval",
+          "key": "approval",
+          "label": "Resolución aprobatoria",
+          "actor": "bank",
+          "condition": "after_approval"
+        },
+        {
+          "id": "SV-NCB022.monitoring",
+          "key": "monitoring",
+          "label": "Seguimiento y servicio de deuda",
+          "actor": "bank",
+          "condition": "after_approval"
+        },
+        {
+          "id": "SV-NCB022.appraisal",
+          "key": "appraisal",
+          "label": "Tasación hipotecaria de antigüedad máxima de tres años",
+          "actor": "bank",
+          "condition": "mortgage"
+        },
+        {
+          "id": "SV-NCB022.other_debt",
+          "key": "other_debt",
+          "label": "Otros créditos del deudor",
+          "actor": "bank",
+          "condition": "applicable"
+        },
+        {
+          "id": "SV-NCB022.cosigner",
+          "key": "cosigner",
+          "label": "Información financiera del codeudor",
+          "actor": "producer",
+          "condition": "cosigner"
+        },
+        {
+          "id": "SV-NCB022.correspondence",
+          "key": "correspondence",
+          "label": "Correspondencia",
+          "actor": "bank",
+          "condition": "applicable"
+        },
+        {
+          "id": "SV-NCB022.evaluation_record",
+          "key": "evaluation_record",
+          "label": "Registro y revisión de evaluaciones",
+          "actor": "bank",
+          "condition": "applicable"
+        },
+        {
+          "id": "SV-NCB022.tax",
+          "key": "tax",
+          "label": "Declaración de renta último ejercicio",
+          "actor": "producer",
+          "condition": "verify_applicability"
+        },
+        {
+          "id": "SV-NCB022.corporate_docs",
+          "key": "corporate_docs",
+          "label": "Auditoría externa, accionistas, acta, escritura y representación",
+          "actor": "producer",
+          "condition": "legal_entity"
+        }
+      ]
+    },
+    {
+      "id": "PE-SBS2184",
+      "country": "PE",
+      "institution": "SBS",
+      "product": "Circular B-2184-2010 y equivalentes, 2.1–2.6",
+      "source": "https://intranet2.sbs.gob.pe/intranet/INT_CN/DV_INT_CN/291/v1.0/Adjuntos/b-2184-2010.c.pdf",
+      "coverage": "regulatory_reference_version_check",
+      "requirements": [
+        {
+          "id": "PE-SBS2184.commercial_report",
+          "key": "commercial_report",
+          "label": "Informe comercial firmado y actualizado",
+          "actor": "producer",
+          "condition": "adapt_to_segment"
+        },
+        {
+          "id": "PE-SBS2184.economic_info",
+          "key": "economic_info",
+          "label": "Información económica y financiera del deudor",
+          "actor": "producer_or_bank",
+          "condition": "adapt_to_segment"
+        },
+        {
+          "id": "PE-SBS2184.cashflow",
+          "key": "cashflow",
+          "label": "Flujo de caja (información simplificada para micro y pequeña empresa)",
+          "actor": "producer_or_bank",
+          "condition": "micro_small"
+        },
+        {
+          "id": "PE-SBS2184.financials",
+          "key": "financials",
+          "label": "Estados financieros para persona jurídica no minorista",
+          "actor": "producer",
+          "condition": "non_retail_legal_entity"
+        },
+        {
+          "id": "PE-SBS2184.file",
+          "key": "file",
+          "label": "Conservación del expediente físico o electrónico",
+          "actor": "bank",
+          "condition": "applicable"
+        },
+        {
+          "id": "PE-SBS2184.update",
+          "key": "update",
+          "label": "Actualización según política; cambios relevantes del informe comercial en 15 días",
+          "actor": "producer_or_bank",
+          "condition": "post_change"
+        }
+      ]
+    },
+    {
+      "id": "PE-SBS11356",
+      "country": "PE",
+      "institution": "SBS",
+      "product": "Evaluación del deudor, cap. I 5.1",
+      "source": "https://intranet2.sbs.gob.pe/dv_int_cn/1097/v9.0/Adjuntos/11356-2008%20actualizada%20con%20Resol%203922-2021.doc.pdf",
+      "coverage": "regulatory_reference_version_check",
+      "requirements": [
+        {
+          "id": "PE-SBS11356.capacity",
+          "key": "capacity",
+          "label": "Capacidad de pago basada en flujo de caja",
+          "actor": "bank",
+          "condition": "applicable"
+        },
+        {
+          "id": "PE-SBS11356.credit_history",
+          "key": "credit_history",
+          "label": "Antecedentes crediticios",
+          "actor": "bank",
+          "condition": "applicable"
+        },
+        {
+          "id": "PE-SBS11356.indicators",
+          "key": "indicators",
+          "label": "Indicadores alternativos suficientes cuando se simplifica documentación",
+          "actor": "producer_or_bank",
+          "condition": "micro_small"
+        }
+      ]
+    },
+    {
+      "id": "SV-BFA",
+      "country": "SV",
+      "institution": "BFA",
+      "product": "Crédito agropecuario",
+      "source": "https://www.bfa.gob.sv/servicios/banca-agro/",
+      "coverage": "partial_public",
+      "requirements": [
+        {
+          "id": "SV-BFA.identity",
+          "key": "identity",
+          "label": "DUI/NIT solicitante",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "SV-BFA.cosigner_id",
+          "key": "cosigner_id",
+          "label": "DUI/NIT codeudor",
+          "actor": "producer",
+          "condition": "cosigner"
+        },
+        {
+          "id": "SV-BFA.experience",
+          "key": "experience",
+          "label": "Experiencia agrícola mínima de 12 meses",
+          "actor": "producer",
+          "condition": "applicable",
+          "operator": ">=",
+          "value": 12
+        },
+        {
+          "id": "SV-BFA.tenure",
+          "key": "tenure",
+          "label": "Comprobante de tenencia",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "SV-BFA.guarantee",
+          "key": "guarantee",
+          "label": "Garantía según modalidad",
+          "actor": "producer_or_bank",
+          "condition": "verify_product"
+        }
+      ]
+    },
+    {
+      "id": "SV-AGRICOLA",
+      "country": "SV",
+      "institution": "Bancoagrícola",
+      "product": "Crédito productivo empresarial",
+      "source": "https://www.bancoagricola.com/credito-productivo",
+      "coverage": "partial_public",
+      "requirements": [
+        {
+          "id": "SV-AGRICOLA.application",
+          "key": "application",
+          "label": "Solicitud firmada",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "SV-AGRICOLA.rating",
+          "key": "rating",
+          "label": "Categoría A o B",
+          "actor": "bank",
+          "condition": "applicable"
+        },
+        {
+          "id": "SV-AGRICOLA.vat",
+          "key": "vat",
+          "label": "Seis declaraciones IVA",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "SV-AGRICOLA.income_tax",
+          "key": "income_tax",
+          "label": "Dos declaraciones de renta",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "SV-AGRICOLA.financials",
+          "key": "financials",
+          "label": "Tres años de EEFF auditados",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "SV-AGRICOLA.projections",
+          "key": "projections",
+          "label": "Proyecciones financieras de al menos tres años",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "SV-AGRICOLA.cashflow",
+          "key": "cashflow",
+          "label": "Flujo mensual de 12 meses y balance de comprobación de seis meses",
+          "actor": "producer",
+          "condition": "amount_usd_gt_350000"
+        },
+        {
+          "id": "SV-AGRICOLA.identity",
+          "key": "identity",
+          "label": "Identidad y registro tributario según tipo",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "SV-AGRICOLA.corporate",
+          "key": "corporate",
+          "label": "Constitución, representación, accionistas y beneficiario final",
+          "actor": "producer",
+          "condition": "legal_entity"
+        },
+        {
+          "id": "SV-AGRICOLA.consent",
+          "key": "consent",
+          "label": "Autorización para compartir información",
+          "actor": "producer",
+          "condition": "applicable"
+        }
+      ]
+    },
+    {
+      "id": "SV-ATL",
+      "country": "SV",
+      "institution": "Banco Atlántida",
+      "product": "Préstamo agropecuario",
+      "source": "https://www.bancatlan.sv/banca-de-empresas/creditos/prestamos-agropecuarios/",
+      "coverage": "partial_public",
+      "requirements": [
+        {
+          "id": "SV-ATL.identity",
+          "key": "identity",
+          "label": "DUI/NIT deudor",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "SV-ATL.cosigner_id",
+          "key": "cosigner_id",
+          "label": "DUI/NIT fiador",
+          "actor": "producer",
+          "condition": "fiador"
+        },
+        {
+          "id": "SV-ATL.age",
+          "key": "age",
+          "label": "Edad máxima 65 años; validar aplicación",
+          "actor": "producer",
+          "condition": "applicable",
+          "operator": "<=",
+          "value": 65
+        },
+        {
+          "id": "SV-ATL.utility",
+          "key": "utility",
+          "label": "Recibo de agua o energía pagado",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "SV-ATL.references",
+          "key": "references",
+          "label": "Referencias comerciales y personales",
+          "actor": "producer",
+          "condition": "applicable"
+        }
+      ]
+    },
+    {
+      "id": "SV-HIP",
+      "country": "SV",
+      "institution": "Banco Hipotecario",
+      "product": "Línea sector café",
+      "source": "https://www.bancohipotecario.com.sv/alimentaria-credito-sector-cafe",
+      "coverage": "product_identified_not_full_checklist",
+      "requirements": [
+        {
+          "id": "SV-HIP.product_terms",
+          "key": "product_terms",
+          "label": "Destino, monto y plazo según campaña y aprobación interna",
+          "actor": "bank",
+          "condition": "confirm_institution"
+        }
+      ]
+    },
+    {
+      "id": "SV-FEDE",
+      "country": "SV",
+      "institution": "Sistema FEDECRÉDITO",
+      "product": "Crédito agropecuario",
+      "source": "https://www.fedecredito.com.sv/producto/credito-agropecuario",
+      "coverage": "product_identified_not_full_checklist",
+      "requirements": [
+        {
+          "id": "SV-FEDE.local_policy",
+          "key": "local_policy",
+          "label": "Requisitos de la caja o banco afiliado",
+          "actor": "bank",
+          "condition": "confirm_institution"
+        }
+      ]
+    },
+    {
+      "id": "PE-AGRO",
+      "country": "PE",
+      "institution": "Agrobanco",
+      "product": "Crédito agrícola",
+      "source": "https://www.agrobanco.com.pe/credito-agricola",
+      "coverage": "partial_public",
+      "requirements": [
+        {
+          "id": "PE-AGRO.identity",
+          "key": "identity",
+          "label": "DNI titular y cónyuge cuando corresponda",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "PE-AGRO.area",
+          "key": "area",
+          "label": "Superficie conducida por pequeño productor: máximo 10 ha",
+          "actor": "producer",
+          "condition": "applicable",
+          "operator": "<=",
+          "value": 10
+        },
+        {
+          "id": "PE-AGRO.experience",
+          "key": "experience",
+          "label": "Tres años de experiencia en el cultivo financiado",
+          "actor": "producer",
+          "condition": "applicable",
+          "operator": ">=",
+          "value": 36
+        }
+      ]
+    },
+    {
+      "id": "PE-FONDO",
+      "country": "PE",
+      "institution": "Agrobanco / Fondo AgroPerú",
+      "product": "Programa agrícola",
+      "source": "https://www.agrobanco.com.pe/programa-agricola",
+      "coverage": "partial_public",
+      "requirements": [
+        {
+          "id": "PE-FONDO.association",
+          "key": "association",
+          "label": "Pertenencia a organización agraria vigente",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "PE-FONDO.area",
+          "key": "area",
+          "label": "Máximo cinco hectáreas en explotación",
+          "actor": "producer",
+          "condition": "applicable",
+          "operator": "<=",
+          "value": 5
+        },
+        {
+          "id": "PE-FONDO.purpose",
+          "key": "purpose",
+          "label": "Capital de trabajo de cultivo transitorio o permanente",
+          "actor": "producer",
+          "condition": "applicable"
+        }
+      ]
+    },
+    {
+      "id": "PE-MUJER",
+      "country": "PE",
+      "institution": "Agrobanco",
+      "product": "Agromujer",
+      "source": "https://www.agrobanco.com.pe/credito-agromujer",
+      "coverage": "partial_public",
+      "requirements": [
+        {
+          "id": "PE-MUJER.identity",
+          "key": "identity",
+          "label": "DNI",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "PE-MUJER.age",
+          "key": "age",
+          "label": "Productora mayor de 20 años",
+          "actor": "producer",
+          "condition": "applicable",
+          "operator": ">",
+          "value": 20
+        },
+        {
+          "id": "PE-MUJER.area",
+          "key": "area",
+          "label": "Hasta 10 ha en explotación",
+          "actor": "producer",
+          "condition": "applicable",
+          "operator": "<=",
+          "value": 10
+        },
+        {
+          "id": "PE-MUJER.experience",
+          "key": "experience",
+          "label": "Al menos dos años de experiencia agropecuaria",
+          "actor": "producer",
+          "condition": "applicable",
+          "operator": ">=",
+          "value": 24
+        },
+        {
+          "id": "PE-MUJER.sales_uit",
+          "key": "sales_uit",
+          "label": "Ventas brutas anuales hasta 100 UIT",
+          "actor": "producer",
+          "condition": "applicable",
+          "operator": "<=",
+          "value": 100
+        }
+      ]
+    },
+    {
+      "id": "PE-CAJA",
+      "country": "PE",
+      "institution": "Caja Arequipa",
+      "product": "Crédito agropecuario",
+      "source": "https://www.cajaarequipa.pe/negocios/credito-agropecuario/",
+      "coverage": "partial_public",
+      "requirements": [
+        {
+          "id": "PE-CAJA.identity",
+          "key": "identity",
+          "label": "Identidad titular y cónyuge/conviviente si corresponde",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "PE-CAJA.tenure",
+          "key": "tenure",
+          "label": "Título, alquiler legalizado, anticresis registrada, certificado de posesión u otra modalidad publicada",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "PE-CAJA.experience",
+          "key": "experience",
+          "label": "Experiencia: FAQ indica tres años; validar criterio según actividad",
+          "actor": "producer",
+          "condition": "confirm_institution"
+        },
+        {
+          "id": "PE-CAJA.transactions",
+          "key": "transactions",
+          "label": "Comprobantes de compra y venta última campaña",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "PE-CAJA.future_sale",
+          "key": "future_sale",
+          "label": "Contrato de venta futura",
+          "actor": "producer",
+          "condition": "export_or_preagreed_chain"
+        }
+      ]
+    },
+    {
+      "id": "PE-HUAN",
+      "country": "PE",
+      "institution": "Caja Huancayo",
+      "product": "Crédito agropecuario",
+      "source": "https://www.cajahuancayo.com.pe/PCM_ProdServicios/PCM_frmModCredito.aspx?cCodigo=45&id=MC023",
+      "coverage": "partial_search_excerpt",
+      "requirements": [
+        {
+          "id": "PE-HUAN.tenure",
+          "key": "tenure",
+          "label": "Declaración de posesión, arriendo u otro sustento del predio",
+          "actor": "producer",
+          "condition": "applicable"
+        }
+      ]
+    },
+    {
+      "id": "PE-MI",
+      "country": "PE",
+      "institution": "Mibanco",
+      "product": "Producción agrícola",
+      "source": "https://www.mibanco.com.pe/prestamos/produccion-agricola",
+      "coverage": "product_terms_not_full_checklist",
+      "requirements": [
+        {
+          "id": "PE-MI.visit",
+          "key": "visit",
+          "label": "Visita del asesor al predio",
+          "actor": "bank",
+          "condition": "applicable"
+        },
+        {
+          "id": "PE-MI.amount_min",
+          "key": "amount_min",
+          "label": "Monto mínimo S/300",
+          "actor": "producer",
+          "condition": "applicable",
+          "operator": ">=",
+          "value": 300
+        },
+        {
+          "id": "PE-MI.amount_max",
+          "key": "amount_max",
+          "label": "Monto máximo S/50.000",
+          "actor": "producer",
+          "condition": "applicable",
+          "operator": "<=",
+          "value": 50000
+        },
+        {
+          "id": "PE-MI.term_min",
+          "key": "term_min",
+          "label": "Plazo mínimo 1 mes",
+          "actor": "producer",
+          "condition": "applicable",
+          "operator": ">=",
+          "value": 1
+        },
+        {
+          "id": "PE-MI.term_max",
+          "key": "term_max",
+          "label": "Plazo máximo 12 meses",
+          "actor": "producer",
+          "condition": "applicable",
+          "operator": "<=",
+          "value": 12
+        }
+      ]
+    },
+    {
+      "id": "PE-COMP",
+      "country": "PE",
+      "institution": "Compartamos Banco",
+      "product": "Agro",
+      "source": "https://www.compartamos.com.pe/Peru/Credito/CreditoNegocio/Agro",
+      "coverage": "partial_public",
+      "requirements": [
+        {
+          "id": "PE-COMP.identity",
+          "key": "identity",
+          "label": "DNI",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "PE-COMP.home",
+          "key": "home",
+          "label": "Documento de vivienda propia o aval con vivienda",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "PE-COMP.crop_plan",
+          "key": "crop_plan",
+          "label": "Plan de cultivo",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "PE-COMP.water",
+          "key": "water",
+          "label": "Plan de riego, constancia ANA o recibo de junta del último trimestre",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "PE-COMP.lease",
+          "key": "lease",
+          "label": "Contrato de alquiler legalizado",
+          "actor": "producer",
+          "condition": "leased_land"
+        },
+        {
+          "id": "PE-COMP.map",
+          "key": "map",
+          "label": "Plano de ubicación",
+          "actor": "producer",
+          "condition": "applicable"
+        },
+        {
+          "id": "PE-COMP.experience",
+          "key": "experience",
+          "label": "24 meses de experiencia",
+          "actor": "producer",
+          "condition": "applicable",
+          "operator": ">=",
+          "value": 24
+        },
+        {
+          "id": "PE-COMP.area",
+          "key": "area",
+          "label": "Propietarios: mínimo 3 ha; confirmar excepción alquiler",
+          "actor": "producer",
+          "condition": "confirm_institution",
+          "operator": ">=",
+          "value": 3
+        },
+        {
+          "id": "PE-COMP.income",
+          "key": "income",
+          "label": "Constancia de ingreso adicional",
+          "actor": "producer",
+          "condition": "if_applicable"
+        },
+        {
+          "id": "PE-COMP.monitoring",
+          "key": "monitoring",
+          "label": "Supervisión periódica hasta venta",
+          "actor": "bank",
+          "condition": "after_approval"
+        }
+      ]
+    }
+  ]
+}
