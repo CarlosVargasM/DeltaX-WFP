@@ -4,7 +4,7 @@ import { analyze } from './analysis.mjs';
 const form = document.querySelector('form');
 const file = document.querySelector('#file');
 const country = document.querySelector('#country');
-const output = document.querySelector('output');
+const output = document.querySelector('section[aria-label=Resultados] output');
 const table = document.querySelector('table');
 const download = document.querySelector('#download');
 let result;

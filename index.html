@@ -6,6 +6,7 @@
 <title>DeltaX | Seguimiento territorial AFCIA/WFP</title>
 <link rel="stylesheet" href="style.css">
 <script type="module" src="app.mjs"></script>
+<script type="module" src="verify.mjs"></script>
 </head>
 <body data-project="WFP" data-columns="territorio,periodo,indicador,unidad,linea_base,actual,meta,fuente">
 <main>
@@ -23,6 +24,16 @@
 <output aria-live="polite">Selecciona un archivo para comenzar.</output>
 <div class="scroll"><table hidden><thead></thead><tbody></tbody></table></div>
 <p><button id="download" disabled>Exportar resultados CSV</button></p>
+</section>
+<section aria-labelledby="verify-title">
+<h2 id="verify-title">Verificar trazabilidad de un archivo</h2>
+<p>Selecciona una ficha DeltaX y el CSV original o el CSV de resultados asociado.</p>
+<div class="controls">
+<label>Ficha de trazabilidad <input id="verify-receipt" type="file" accept=".json"></label>
+<label>Archivo a comprobar <input id="verify-file" type="file" accept=".csv"></label>
+<button id="verify-button" type="button">Comprobar huella</button>
+</div>
+<p><output id="verify-status" aria-live="polite"></output></p>
 </section>
 </main>
 </body>
