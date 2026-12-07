@@ -40,8 +40,8 @@ export function importIndicators(csv,context){
   return d.fields.flatMap(([column,indicator,unit,nature,sourceField])=>{
    const v=value(r[column]);if(v===null)return [];
    const u=unit??text(r.Unidad,'unidad');
-   if(u==='%'&&(v<0||v>100))throw Error('Porcentaje fuera de rango');
-   return [record(r,context,{...base,indicator,unit:u,value:v,nature,source:text(r[sourceField??d.source],'fuente')})];
+   if(project!=='Climate'&&u==='%'&&(v<0||v>100))throw Error('Porcentaje fuera de rango');
+   return [record(r,context,{...base,indicator,unit:u,value:v,nature,source:project==='Water'&&['cobertura_riego','riego_no_cubierto'].includes(indicator)?text(r[d.source],'fuente')+' | '+text(r['Fuente del aporte'],'fuente del aporte'):text(r[sourceField??d.source],'fuente')})];
   });
  });
 }
