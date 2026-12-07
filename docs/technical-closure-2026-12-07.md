@@ -47,3 +47,9 @@ Por proyecto: comprobar requisitos aprobados, pruebas de regresión, fuentes y d
 - EarthEngine: no se encontró ejecución GitHub Actions con evento push asociada a la corrección `bbb2a0b496132338fc4d55755e8720afe4886679`. Pendiente verificación remota; no se repitió el piloto.
 
 Resultado: 20/21 proyectos con al menos alguna comprobación ejecutada en las revisiones de cierre (alcances diferentes), 0/21 con cierre integral acreditado. El objetivo permanece 21/21 terminados y operativos. No se amplió el alcance.
+
+## Cierre del requisito de selección territorial de Satellite — implementación
+
+Se incorporó el mapa de selección por dos esquinas, reutilizando el patrón existente de MRV. El país centra el mapa, no delimita por sí solo el territorio; al cambiar de país se borra la extensión anterior. La consulta sigue usando un rectángulo WGS84, no un deslinde catastral. No requiere archivos ni coordenadas manuales cuando el mapa está disponible. Commits Satellite `7cd612b39cfbaba603a16f0b78063cb5e9e5a8d5` y `034bb1994b589ef7e408995b0802e7f0b811c70c`. Cuatro comprobaciones aprobadas con DOM y Leaflet simulados sobre blob `8242f321ebac56333e7f54f90af3e8ff5908f3c7`. Pendiente navegador y consulta Copernicus reales; Satellite no se declara cerrado.
+
+EarthEngine: el flujo histórico PARDIG está configurado para push en main o workflow_dispatch. La corrección existente está en la rama de trabajo, sin ejecución push asociada. El conector no ofrece despacho de flujos nuevos; reejecutar el trabajo histórico volvería a usar el commit anterior, no la corrección. No se fusionó main ni se repitió el piloto. Se requiere ejecución del flujo operativo con código actualizado y autorización existente, sin nueva solicitud de acceso. Cierre integral acreditado: 0/21.
