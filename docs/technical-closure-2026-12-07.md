@@ -39,3 +39,11 @@ Se intentaron consultas directas reales con los adaptadores de FoodSecurity, Agr
 ## Criterio de cierre
 
 Por proyecto: comprobar requisitos aprobados, pruebas de regresión, fuentes y datos reales cuando correspondan, interfaz y flujo operativo, exportación y trazabilidad. Registrar referencias y resultados. Distinguir bloqueos externos de tareas propias. No afirmar 100% por número de commits o porcentaje de repositorios intervenidos. En esta revisión no se certifica ningún cierre integral.
+
+## Revisión posterior — criterio de cierre 21/21
+
+- MRV: 12 comprobaciones del núcleo existentes aprobadas en arnés JS adaptado; GEDI simulado. No se reejecutó la suite de paginación STAC en esta revisión ni se acreditó acceso real a datos. Motor `630ae2198f1c8f135c9f2108b2688a598ab3305d` y pruebas `f0d49d5bf2ee5996738ce47d8185cd08904f65b2`.
+- Field: corregido el selector del botón de guardado y protegido contra envíos simultáneos. Commits `23ef740b777db5fd11b89e300c0111bdd564d42c` y `a7976fc766c108d1c3726c6287f062cf7b776d60`. Siete comprobaciones aprobadas sobre el script corregido `6eab69b0e6fb7ce5f10d741648b66e0bbfde04b6` mediante DOM, almacenamiento y GPS simulados: respaldo anterior, metadatos GPS, precisión inválida, identidad de evidencia, envío duplicado, persistencia de precisión, restablecimiento del botón. No es prueba en navegador físico ni de sincronización remota.
+- EarthEngine: no se encontró ejecución GitHub Actions con evento push asociada a la corrección `bbb2a0b496132338fc4d55755e8720afe4886679`. Pendiente verificación remota; no se repitió el piloto.
+
+Resultado: 20/21 proyectos con al menos alguna comprobación ejecutada en las revisiones de cierre (alcances diferentes), 0/21 con cierre integral acreditado. El objetivo permanece 21/21 terminados y operativos. No se amplió el alcance.
