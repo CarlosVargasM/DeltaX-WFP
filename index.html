@@ -7,6 +7,7 @@
 <link rel="stylesheet" href="style.css">
 <script type="module" src="app.mjs"></script>
 <script type="module" src="verify.mjs"></script>
+<script type="module" src="consolidation-ui.mjs"></script>
 </head>
 <body data-project="WFP" data-columns="territorio,periodo,indicador,unidad,linea_base,actual,meta,fuente">
 <main>
@@ -34,6 +35,30 @@
 <button id="verify-button" type="button">Comprobar huella</button>
 </div>
 <p><output id="verify-status" aria-live="polite"></output></p>
+</section>
+<section aria-labelledby="consolidation-title">
+<h2 id="consolidation-title">Consolidación territorial de proyectos DeltaX</h2>
+<p>Integra exportaciones de resultados existentes, preservando país, territorio, período, unidad, naturaleza del dato y fuente. No suma territorios ni mezcla proyecciones con observaciones.</p>
+<form id="consolidation-form">
+<div class="controls">
+<label>Proyecto<select id="consolidation-project"></select></label>
+<label>País si el archivo no lo contiene<select id="consolidation-country"><option value="">Seleccionar país</option><option>El Salvador</option><option>República Dominicana</option><option>Perú</option></select></label>
+<label>Territorio asociado (para escenas Satellite)<input id="consolidation-territory"></label>
+<label>Resultados existentes<input id="consolidation-file" type="file" accept=".csv,text/csv" required></label>
+<button type="submit">Incorporar resultados</button>
+</div></form>
+<output id="consolidation-status" aria-live="polite"></output>
+<div class="controls">
+<label>País<select id="consolidation-filter-country"></select></label>
+<label>Proyecto<select id="consolidation-filter-project"></select></label>
+<label>Área temática<select id="consolidation-filter-category"></select></label>
+<label>Territorio<select id="consolidation-filter-territory"></select></label>
+<label>Período<select id="consolidation-filter-period"></select></label>
+</div><p id="consolidation-summary" aria-live="polite"></p>
+<div class="scroll"><table><thead><tr><th>País</th><th>Proyecto</th><th>Tema</th><th>Territorio</th><th>Período</th><th>Dimensión</th><th>Indicador</th><th>Unidad</th><th>Valor</th><th>Naturaleza</th><th>Fuente</th><th>Archivo</th></tr></thead><tbody id="consolidation-rows"></tbody></table></div>
+<p id="consolidation-limit"></p>
+<button id="consolidation-export" type="button" disabled>Exportar consolidado</button>
+<button id="consolidation-clear" type="button" disabled>Limpiar consolidación local</button>
 </section>
 </main>
 </body>
