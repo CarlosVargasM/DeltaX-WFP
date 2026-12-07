@@ -4,3 +4,5 @@ Plataforma de inteligencia territorial orientada a los objetivos de WFP. Integra
 ## Aplicación
 
 Ejecuta `python3 -m http.server 8150` en el repositorio y abre `http://localhost:8150`. Selecciona el país e importa un CSV UTF-8 con encabezados `territorio,periodo,indicador,unidad,linea_base,actual,meta,fuente`. Registra indicadores con una fuente verificable. Mantén la misma unidad para línea base, medición actual y meta. El procesamiento y la exportación son locales al navegador.
+
+Para consolidar varios países en una sola carga, añade la columna opcional `pais` con los nombres El Salvador, República Dominicana o Perú. Sin esa columna se aplica el selector de país a todo el archivo. La exportación conserva país, territorio, período, avance calculado y referencia de origen por fila.

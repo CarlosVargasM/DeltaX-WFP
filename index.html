@@ -13,11 +13,11 @@
 <form>
 <p>Registra indicadores con una fuente verificable. Mantén la misma unidad para línea base, medición actual y meta.</p>
 <div class="controls">
-<label>País<select id="country"><option>El Salvador</option><option>República Dominicana</option><option>Perú</option></select></label>
+<label>País predeterminado<select id="country"><option>El Salvador</option><option>República Dominicana</option><option>Perú</option></select></label>
 <label>Archivo de campo<input type="file" id="file" accept=".csv,text/csv" required></label>
 <button>Analizar</button>
 </div>
-<p>CSV UTF-8 separado por comas, con punto decimal. Encabezados <code>territorio,periodo,indicador,unidad,linea_base,actual,meta,fuente</code>.</p>
+<p>CSV UTF-8 separado por comas, con punto decimal. Encabezados <code>territorio,periodo,indicador,unidad,linea_base,actual,meta,fuente</code>. Añade la columna <code>pais</code> para consolidar El Salvador, República Dominicana y Perú en un solo archivo.</p>
 </form>
 <section aria-label="Resultados">
 <output aria-live="polite">Selecciona un archivo para comenzar.</output>

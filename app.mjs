@@ -32,7 +32,7 @@ form.addEventListener('submit', async event => {
         const content = await selected.text();
         if (request !== revision) return;
         const columns = document.body.dataset.columns.split(',');
-        result = analyze(parseCsv(content, columns));
+        result = analyze(parseCsv(content, columns), country.value);
         table.tHead.replaceChildren();
         table.tBodies[0].replaceChildren();
         const header = table.tHead.insertRow();
@@ -49,7 +49,7 @@ form.addEventListener('submit', async event => {
                     value.toLocaleString('es', { maximumFractionDigits: 4 }) : value;
             }
         }
-        output.textContent = [country.value, result.summary,
+        output.textContent = [result.summary,
             result.rows.length > 500 ? 'Vista de las primeras 500 filas' : ''].filter(Boolean).join(' · ');
         table.hidden = false;
         download.disabled = false;
@@ -60,7 +60,7 @@ form.addEventListener('submit', async event => {
 
 download.addEventListener('click', () => {
     if (!result) return;
-    const rows = [['país', ...result.columns], ...result.rows.map(row => [country.value, ...row])];
+    const rows = [result.columns, ...result.rows];
     const url = URL.createObjectURL(new Blob([encodeCsv(rows)], { type: 'text/csv;charset=utf-8' }));
     const link = document.createElement('a');
     link.href = url;
