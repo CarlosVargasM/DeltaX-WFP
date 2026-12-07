@@ -8,3 +8,7 @@ Ejecuta `python3 -m http.server 8150` en el repositorio y abre `http://localhost
 Para consolidar varios países en una sola carga, añade la columna opcional `pais` con los nombres El Salvador, República Dominicana o Perú. Sin esa columna se aplica el selector de país a todo el archivo. La exportación conserva país, territorio, período, avance calculado y referencia de origen por fila.
 
 La sección de trazabilidad compara en el navegador la huella SHA-256 de un CSV con la ficha descargada de los siete proyectos prioritarios. La coincidencia confirma qué archivo corresponde a la ficha. La autorización de la fuente y la validez de los datos se revisan con el responsable de la evidencia.
+
+## Consolidación territorial
+
+La interfaz admite exportaciones existentes de Water, Forecast (bandas), FoodSecurity, Climate, AgroEconomy, Risk y Satellite. Conserva país, territorio, período, dimensión, unidad, naturaleza y fuente. Omite duplicados exactos y rechaza conflictos. No agrega superficies o personas potencialmente superpuestas, ni convierte estimaciones en observaciones. Para Satellite requiere asociación territorial explícita. El almacenamiento es temporal en el navegador y permite exportar el consolidado. Pendientes: ejecutar pruebas (`node --test tests/consolidation.test.mjs`), conectar servicios compartidos sin importación manual y validar con datos reales. No se han acreditado indicadores de impacto AFCIA por esta incorporación.
