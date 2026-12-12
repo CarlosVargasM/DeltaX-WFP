@@ -1,8 +1,8 @@
 // DeltaX: scenario engine. Synthetic data only. No trained credit score.
 function evaluateScenario(s){
   if(!s||typeof s!=="object")throw Error("Escenario requerido");
-  if(!["SV","PE","DO"].includes(s.country))throw Error("País fuera del alcance AFCIA");
-  if(!["USD","PEN","DOP"].includes(s.currency))throw Error("Moneda no admitida");
+  if(!["SV","PE","DO","PA"].includes(s.country))throw Error("País fuera del alcance AFCIA");
+  if(!["USD","PEN","DOP","PAB"].includes(s.currency))throw Error("Moneda no admitida");
   if(s.demo!==true)throw Error("Versión de demostración: solo datos sintéticos");
   const nonneg=(x,k)=>{if(typeof x!=="number"||!Number.isFinite(x)||x<0)throw Error("Valor faltante o inválido: "+k);return x};
   const start=nonneg(s.openingCash,"saldo inicial");
