@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {fcsFields,rcsiFields,fcs,rcsi,parseContext,change} from '../humanitarian-engine.mjs';
+const record=(fields,n)=>Object.fromEntries(fields.map(([k])=>[k,n]));
+test('WFP weights and limits for complete responses',()=>{assert.equal(fcs(record(fcsFields,7),'standard').score,112);assert.equal(fcs(record(fcsFields,0),'standard').category,'Pobre');assert.equal(fcs(record(fcsFields,2),'standard').category,'Limítrofe');assert.equal(fcs(record(fcsFields,2),'adjusted').category,'Limítrofe');assert.equal(rcsi(record(rcsiFields,7)).score,56);assert.equal(rcsi(record(rcsiFields,0)).score,0)});
+test('missing frequencies never imputed',()=>{assert.equal(fcs({},'standard'),null);assert.equal(rcsi({...record(rcsiFields,1),rCSIBorrow:8}),null)});
+test('national change uses exact prior year',()=>{assert.equal(change([{year:2020,value:10},{year:2022,value:20}]).delta,null);assert.equal(change([{year:2020,value:10},{year:2021,value:20}]).delta,10)});

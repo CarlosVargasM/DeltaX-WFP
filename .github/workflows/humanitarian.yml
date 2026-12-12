@@ -1,0 +1,15 @@
+name: Humanitarian indicator verification
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/humanitarian.test.mjs
+      - run: node --check terminal.mjs
+      - run: node --input-type=module -e "import {testRisk} from './credit/risk/engine.mjs';let r=testRisk();console.log(r);if(r.some(x=>!x.pass))process.exit(1)"
